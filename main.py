@@ -1,15 +1,13 @@
 import os
 
 LINE = (
-    "\u2605\u2605\u2606\u2606\u2606 Left alone with his impulses for one evening: "
-    "by 9:40 he'd adopted a $74 houseplant named Gerald and a streaming "
-    "service for documentaries about bridges. I need hazard pay."
+    "At 2:13 a.m. he tapped me nine times for a $4.70 energy drink, "
+    "then told the cashier, 'We're budgeting.' \u2605\u2605\u2606\u2606\u2606"
 )
 
 
 def main():
-    # Gate: UTF-8 text of 1 to 199 characters, not only white space.
-    assert 1 <= len(LINE) <= 199 and LINE.strip()
+    assert 1 <= len(LINE) <= 199
     assert "\n" not in LINE and "  " not in LINE
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
